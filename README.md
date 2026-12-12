@@ -1,5 +1,5 @@
 # postgresql-task-8-table-partitioning
-Data-based table partitioning and partition pruning using PostgreSQL with EXPLAIN ANALYZE.
+Date-based table partitioning and partition pruning using PostgreSQL with EXPLAIN ANALYZE.
 
 PostgreSQL Task 8 – Date-Based Table Partitioning
 
